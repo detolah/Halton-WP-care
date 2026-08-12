@@ -6,7 +6,9 @@ Live site: [haltonwpcare.ca](https://haltonwpcare.ca)
 
 ## Tech
 
-Static HTML/CSS, hosted on Cloudflare Pages with auto-deploy from this repository.
+Static HTML/CSS, hosted on Cloudflare Pages with auto-deploy from this repository. Includes a customer request form powered by FormSubmit with spam protection and a thank-you redirect.
+
+A modern agency-style layout now powers both the home page and the dedicated ad landing page at `/request-for-website-maintenance/`, using a shared stylesheet for consistent branding and conversion-focused design.
 
 ## Services
 

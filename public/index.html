@@ -38,7 +38,7 @@
 </head>
 <body>
   <header>
-    <div class="wrap" style="display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap;">
+    <div class="wrap header-bar">
       <a href="/" class="brand-mark" aria-label="Halton WP Care home">
         <div class="brand-glyph">H</div>
         <div class="brand-text">
@@ -50,7 +50,7 @@
         <a href="#plans">Plans</a>
         <a href="#why">Why us</a>
         <a href="#process">How it works</a>
-        <a href="#contact">Contact</a>
+        <a href="#contact" class="nav-cta">Get started</a>
       </nav>
     </div>
   </header>
@@ -68,10 +68,17 @@
           </div>
         </div>
         <div class="hero-panel">
-          <div class="hero-visual">
-            <img src="/og-image.png" alt="WordPress maintenance and care" />
+          <div class="care-panel">
+            <div class="care-panel-head">
+              <strong>Your site, looked after</strong>
+              <span>What's covered</span>
+            </div>
+            <div class="care-row"><span>WordPress core &amp; plugins</span><span class="care-status">Kept current</span></div>
+            <div class="care-row"><span>Off-site backups</span><span class="care-status">Daily</span></div>
+            <div class="care-row"><span>Security scanning</span><span class="care-status">Ongoing</span></div>
+            <div class="care-row"><span>Uptime monitoring</span><span class="care-status">24/7</span></div>
           </div>
-          <div class="stats-grid" style="margin-top: 30px; grid-template-columns: repeat(3, minmax(0, 1fr));">
+          <div class="stats-grid">
             <div class="stat-card">
               <h3>24/7 monitoring</h3>
               <p>Know when your site goes down before your customers do.</p>
@@ -91,9 +98,11 @@
 
     <section id="plans" class="section alt">
       <div class="wrap">
-        <span class="section-label">Care plans</span>
-        <h2 class="section-title">Simple plans, clearly organized.</h2>
-        <p class="section-copy">Every plan includes coverage for WordPress updates, backups, security checks, and direct support. Pick the level that matches your site’s traffic and risk profile.</p>
+        <div class="section-head center">
+          <span class="section-label">Care plans</span>
+          <h2 class="section-title">Simple plans, clearly organized.</h2>
+          <p class="section-copy">Every plan includes coverage for WordPress updates, backups, security checks, and direct support. Pick the level that matches your site’s traffic and risk profile.</p>
+        </div>
         <div class="plan-grid">
           <article class="plan-card">
             <div class="plan-name">Care Basic</div>
@@ -135,6 +144,20 @@
             <a href="#contact" class="btn btn-secondary">Choose WooCommerce</a>
           </article>
         </div>
+        <div class="stats-band">
+          <div>
+            <span class="stat-figure">$79</span>
+            <span class="stat-label">Starting plan, per month CAD</span>
+          </div>
+          <div>
+            <span class="stat-figure">24/7</span>
+            <span class="stat-label">Uptime monitoring on every plan</span>
+          </div>
+          <div>
+            <span class="stat-figure">1 day</span>
+            <span class="stat-label">Business-day reply to every request</span>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -163,10 +186,10 @@
             </div>
           </div>
         </div>
-        <div class="hero-panel" style="padding: 36px;">
+        <div class="hero-panel panel-compact">
           <h3>Real support, not a queue</h3>
           <p>When you reach out, you’re answering the person doing the work. There’s no call centre, no agent relay, and no offshore team.</p>
-          <div class="feature-grid" style="margin-top: 32px; grid-template-columns: 1fr;">
+          <div class="feature-grid stack">
             <div class="feature-card">
               <h3>Direct communication</h3>
               <p>Messages are handled personally, and updates are shared clearly.</p>
@@ -180,11 +203,45 @@
       </div>
     </section>
 
-    <section class="section alt">
+    <section id="process" class="section alt">
       <div class="wrap">
-        <span class="section-label">Projects</span>
-        <h2 class="section-title">Recent work and WordPress care outcomes.</h2>
-        <p class="section-copy">A selection of website updates, security reviews, and maintenance tasks completed for clients in Halton and beyond.</p>
+        <div class="section-head center">
+          <span class="section-label">How it works</span>
+          <h2 class="section-title">Four steps from first look to fully looked after.</h2>
+          <p class="section-copy">No lengthy onboarding and no long-term contract. Most sites are under care within a few days of the first conversation.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-number">1</div>
+            <h3>Free health check</h3>
+            <p>Send your website address and I’ll review updates, backups, security, and speed at no cost.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">2</div>
+            <h3>A plan and a price</h3>
+            <p>You get a written recommendation covering what needs attention and what it will cost, before any work starts.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">3</div>
+            <h3>Setup and first pass</h3>
+            <p>Backups, monitoring, and security are put in place, and anything urgent gets fixed straight away.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-number">4</div>
+            <h3>Ongoing care</h3>
+            <p>Updates, checks, and monitoring continue every month, with direct support whenever you need it.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head center">
+          <span class="section-label">Projects</span>
+          <h2 class="section-title">Recent work and WordPress care outcomes.</h2>
+          <p class="section-copy">A selection of website updates, security reviews, and maintenance tasks completed for clients in Halton and beyond.</p>
+        </div>
         <div class="project-grid">
           <article class="project-card">
             <div class="project-thumb"><span>Site update + security audit</span></div>
@@ -210,10 +267,12 @@
       </div>
     </section>
 
-    <section class="section">
+    <section class="section alt">
       <div class="wrap">
-        <span class="section-label">FAQ</span>
-        <h2 class="section-title">Frequently asked questions</h2>
+        <div class="section-head center">
+          <span class="section-label">FAQ</span>
+          <h2 class="section-title">Frequently asked questions</h2>
+        </div>
         <div class="faq-list">
           <details>
             <summary>What is included in a care plan?</summary>
@@ -236,12 +295,12 @@
     </section>
 
     <section id="contact" class="contact-section">
-      <div class="wrap contact-grid" style="grid-template-columns: 1.1fr 0.9fr; gap: 36px;">
+      <div class="wrap contact-grid">
         <div>
           <span class="section-label">Contact</span>
-          <h2 class="section-title" style="color:white;">Ready to stop worrying about your WordPress site?</h2>
-          <p class="section-copy" style="color:rgba(255,255,255,0.85);">Send a request and I’ll reply within one business day with a free health check, a clear recommendation, and the best next step for your website.</p>
-          <div class="card" style="margin-top: 32px; border-color: rgba(255,255,255,0.16); background: rgba(255,255,255,0.08); color: white;">
+          <h2 class="section-title">Ready to stop worrying about your WordPress site?</h2>
+          <p class="section-copy">Send a request and I’ll reply within one business day with a free health check, a clear recommendation, and the best next step for your website.</p>
+          <div class="card">
             <h3>Need help faster?</h3>
             <p>Email <a href="mailto:hello@haltonwpcare.ca">hello@haltonwpcare.ca</a> or call <a href="tel:+13658555313">(365) 855-5313</a>.</p>
           </div>
@@ -271,12 +330,21 @@
             <input id="email" name="email" type="email" required>
           </div>
           <div class="field">
+            <label for="plan">Which plan are you interested in?</label>
+            <select id="plan" name="plan" required>
+              <option value="">Select a plan</option>
+              <option>Care Basic — $79/mo</option>
+              <option>Care Plus — $149/mo</option>
+              <option>Care WooCommerce — $229/mo</option>
+              <option>Not sure yet — recommend one for me</option>
+            </select>
+          </div>
+          <div class="field">
             <label for="message">What would you like help with?</label>
             <textarea id="message" name="message" rows="5" required></textarea>
           </div>
 
           <button type="submit" class="btn btn-primary">Send request</button>
-          <p class="form-hint">Spam protection is active. If a human filled out this form, your message will be delivered right away.</p>
           <div id="form-status" class="success-message" aria-live="polite"></div>
         </form>
       </div>
@@ -285,13 +353,41 @@
 
   <footer class="footer">
     <div class="wrap">
-      <div>© <span id="year"></span> Halton WP Care · Adeniran Adetola · Halton Region, Ontario</div>
-      <div>Independent WordPress specialist. Not affiliated with Automattic, Inc.</div>
+      <div class="footer-top">
+        <div class="footer-col">
+          <h3>Halton WP Care</h3>
+          <p class="footer-blurb">WordPress maintenance for small businesses across Milton, Oakville, Burlington, Georgetown, and Halton Hills.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="#plans">Care plans</a></li>
+            <li><a href="#why">Why choose me</a></li>
+            <li><a href="#process">How it works</a></li>
+            <li><a href="/request-for-website-maintenance/">Request maintenance</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:hello@haltonwpcare.ca">hello@haltonwpcare.ca</a></li>
+            <li><a href="tel:+13658555313">(365) 855-5313</a></li>
+            <li>Halton Region, Ontario</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© <span id="year"></span> Halton WP Care · Adeniran Adetola</div>
+        <div>Independent WordPress specialist. Not affiliated with Automattic, Inc.</div>
+      </div>
     </div>
   </footer>
 
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
+    const yearEl = document.getElementById('year');
+    if (yearEl) {
+      yearEl.textContent = new Date().getFullYear();
+    }
     const params = new URLSearchParams(window.location.search);
     if (params.get('submitted') === 'true') {
       const status = document.getElementById('form-status');

@@ -3,6 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18386335813"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'AW-18386335813');
+  </script>
+
   <title>Request Website Maintenance | Halton WP Care</title>
   <meta name="description" content="Request website maintenance from Halton WP Care. Local Halton WordPress support for updates, backups, security, and reliable site care." />
   <meta name="robots" content="index, follow" />
@@ -259,12 +270,27 @@
     if (yearEl) {
       yearEl.textContent = new Date().getFullYear();
     }
+    /*
+      Google Ads conversion label, e.g. 'AW-18386335813/AbC-D_efG-h12_34-567'.
+      Find it in Google Ads under Goals > Conversions > your conversion action
+      > Tag setup. Deliberately empty: the conversion below no-ops until set.
+    */
+    const ADS_CONVERSION_LABEL = '';
+
     const params = new URLSearchParams(window.location.search);
     if (params.get('submitted') === 'true') {
       const status = document.getElementById('form-status');
       if (status) {
         status.textContent = 'Thanks — your request is on its way. I usually reply within one business day.';
         status.style.display = 'block';
+      }
+      /*
+        Fired on the post-submit return, not on button click. The form does a
+        full-page POST to FormSubmit and only lands back here once reCAPTCHA is
+        cleared, so this counts completed submissions rather than attempts.
+      */
+      if (ADS_CONVERSION_LABEL && typeof gtag === 'function') {
+        gtag('event', 'conversion', { send_to: ADS_CONVERSION_LABEL });
       }
     }
   </script>

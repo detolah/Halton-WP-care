@@ -6,7 +6,9 @@ Live site: [haltonwpcare.ca](https://haltonwpcare.ca)
 
 ## Tech
 
-Static HTML/CSS, hosted on Cloudflare Pages with auto-deploy from this repository. Includes a customer request form powered by FormSubmit with spam protection and a thank-you redirect.
+Static HTML/CSS, served by a Cloudflare Worker with static assets and auto-deployed from this repository on every push to `main`. Includes a customer request form powered by FormSubmit with spam protection and a thank-you redirect.
+
+All site files live in `public/` — that is the asset root `wrangler.jsonc` deploys, so it is the only place to edit them. Do not keep duplicate copies at the repo root; they will not ship.
 
 A modern agency-style layout now powers both the home page and the dedicated ad landing page at `/request-for-website-maintenance/`, using a shared stylesheet for consistent branding and conversion-focused design.
 

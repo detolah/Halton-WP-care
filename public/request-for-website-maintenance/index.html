@@ -21,7 +21,7 @@
 </head>
 <body>
   <header>
-    <div class="wrap" style="display:flex; justify-content:space-between; align-items:center; gap:20px; flex-wrap:wrap;">
+    <div class="wrap header-bar">
       <a href="/" class="brand-mark" aria-label="Halton WP Care home">
         <div class="brand-glyph">H</div>
         <div class="brand-text">
@@ -46,10 +46,17 @@
           </div>
         </div>
         <div class="hero-panel">
-          <div class="hero-visual">
-            <img src="/og-image.png" alt="WordPress maintenance dashboard showing update and backup status." />
+          <div class="care-panel">
+            <div class="care-panel-head">
+              <strong>Your free site check</strong>
+              <span>What I review</span>
+            </div>
+            <div class="care-row"><span>Core &amp; plugin versions</span><span class="care-status">Checked</span></div>
+            <div class="care-row"><span>Backup coverage</span><span class="care-status">Checked</span></div>
+            <div class="care-row"><span>Security &amp; malware</span><span class="care-status">Checked</span></div>
+            <div class="care-row"><span>Page load speed</span><span class="care-status">Checked</span></div>
           </div>
-          <div class="stats-grid" style="margin-top: 30px; grid-template-columns: repeat(2, minmax(0, 1fr));">
+          <div class="stats-grid">
             <div class="stat-card">
               <h3>1 business day reply</h3>
               <p>You'll hear back from me directly, not a ticket queue.</p>
@@ -88,10 +95,10 @@
             </div>
           </div>
         </div>
-        <div class="hero-panel" style="padding:36px;">
+        <div class="hero-panel panel-compact">
           <h3>Updates that don't break things</h3>
           <p>Core, theme, and plugin updates tested against a fresh backup, so an update never takes your site down.</p>
-          <div class="feature-grid" style="margin-top:30px;">
+          <div class="feature-grid stack">
             <div class="feature-card">
               <h3>Security and uptime monitoring</h3>
               <p>Malware scanning and uptime checks mean I know your site is down before your customers do.</p>
@@ -111,7 +118,7 @@
           <span class="section-label">Get started</span>
           <h2 class="section-title">Share your website details and the problem you want solved.</h2>
           <p class="section-copy">Tell me what's going wrong and I'll reply with a fix, a plan, and a price.</p>
-          <div class="service-grid" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
+          <div class="service-grid wide">
             <div class="service-card">
               <h3>Maintenance plans</h3>
               <p>Updates, backups, monitoring, and security aligned to your site.</p>
@@ -128,7 +135,7 @@
         </div>
         <form class="contact-panel" action="https://formsubmit.co/hello@haltonwpcare.ca" method="POST" autocomplete="off">
           <input type="hidden" name="_subject" value="Website maintenance request">
-          <input type="hidden" name="_next" value="/request-for-website-maintenance/?submitted=true">
+          <input type="hidden" name="_next" value="https://haltonwpcare.ca/request-for-website-maintenance/?submitted=true">
           <input type="hidden" name="_autoresponse" value="Thanks for your request. I’ll reply within one business day with the next step for your website maintenance plan.">
           <input type="hidden" name="_template" value="table">
           <input type="hidden" name="_blacklist" value="spam, viagra, casino, free money, loan, adult">
@@ -158,6 +165,16 @@
             </select>
           </div>
           <div class="field">
+            <label for="plan">Which plan are you interested in?</label>
+            <select id="plan" name="plan" required>
+              <option value="">Select a plan</option>
+              <option>Care Basic — $79/mo</option>
+              <option>Care Plus — $149/mo</option>
+              <option>Care WooCommerce — $229/mo</option>
+              <option>Not sure yet — recommend one for me</option>
+            </select>
+          </div>
+          <div class="field">
             <label for="message">Tell me about your website</label>
             <textarea id="message" name="message" rows="5" required></textarea>
           </div>
@@ -170,9 +187,11 @@
 
     <section class="section alt">
       <div class="wrap">
-        <span class="section-label">Who I work with</span>
-        <h2 class="section-title">Local support for Halton businesses.</h2>
-        <p class="section-copy">I work directly with each client, no call centre and no offshore team. Just straightforward WordPress care and clear communication.</p>
+        <div class="section-head center">
+          <span class="section-label">Who I work with</span>
+          <h2 class="section-title">Local support for Halton businesses.</h2>
+          <p class="section-copy">I work directly with each client, no call centre and no offshore team. Just straightforward WordPress care and clear communication.</p>
+        </div>
         <div class="project-grid">
           <article class="project-card">
             <h3>Local business websites</h3>
@@ -189,17 +208,57 @@
         </div>
       </div>
     </section>
+
+    <section class="cta-band">
+      <div class="wrap">
+        <span class="section-label">Get started</span>
+        <h2 class="section-title">Let’s get your website looked after.</h2>
+        <p class="section-copy">Send your site address and I’ll reply within one business day with a free health check and a clear recommendation.</p>
+        <div class="cta-group">
+          <a href="#request" class="btn btn-primary">Get my free site check</a>
+          <a href="/#plans" class="btn btn-secondary">See care plans</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
     <div class="wrap">
-    <div>© <span id="year"></span> Halton WP Care · Halton Region, Ontario</div>
-      <div><a href="mailto:hello@haltonwpcare.ca">hello@haltonwpcare.ca</a></div>
+      <div class="footer-top">
+        <div class="footer-col">
+          <h3>Halton WP Care</h3>
+          <p class="footer-blurb">WordPress maintenance for small businesses across Milton, Oakville, Burlington, Georgetown, and Halton Hills.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/#plans">Care plans</a></li>
+            <li><a href="/#process">How it works</a></li>
+            <li><a href="#request">Request maintenance</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:hello@haltonwpcare.ca">hello@haltonwpcare.ca</a></li>
+            <li><a href="tel:+13658555313">(365) 855-5313</a></li>
+            <li>Halton Region, Ontario</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© <span id="year"></span> Halton WP Care · Adeniran Adetola</div>
+        <div>Independent WordPress specialist. Not affiliated with Automattic, Inc.</div>
+      </div>
     </div>
   </footer>
 
   <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
+    const yearEl = document.getElementById('year');
+    if (yearEl) {
+      yearEl.textContent = new Date().getFullYear();
+    }
     const params = new URLSearchParams(window.location.search);
     if (params.get('submitted') === 'true') {
       const status = document.getElementById('form-status');
